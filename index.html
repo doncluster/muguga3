@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muguga Green Comprehensive School in Westlands, Nairobi: admissions, CBC curriculum, news and school life.">
+    <title>MUGUGA COMPREHENSIVE SCHOOL | Home</title>
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <!-- Transparent Floating Header & Navigation -->
+    <header id="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Muguga Comprehensive School Logo">
+                <span>MUGUGA COMPREHENSIVE SCHOOL</span>
+            </a>
+    
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="academia.html">Academia</a></li>
+                <li><a href="co-curricular.html">Co-Curricular</a></li>
+                <li><a href="faq.html">FAQs</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="downloads.html">Downloads</a></li>
+            </ul>
+    
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+        </nav>
+    </header>
+
+    <!-- Animated 4-Slide Hero Section with Floating Left Hexagons & Aligned Text -->
+    <section class="hero-slideshow-section">
+        <!-- Decorative Persistent Floating Hexagons (Floating Above Images) -->
+        <div class="hero-hexagons" aria-hidden="true">
+            <svg width="450" height="500" viewBox="0 0 450 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="70,20 130,55 130,125 70,160 10,125 10,55" stroke="rgba(255, 255, 255, 0.16)" stroke-width="2" fill="rgba(255, 255, 255, 0.04)"/>
+                <polygon points="190,20 250,55 250,125 190,160 130,125 130,55" stroke="rgba(255, 255, 255, 0.12)" stroke-width="2"/>
+                <polygon points="310,20 370,55 370,125 310,160 250,125 250,55" stroke="rgba(255, 255, 255, 0.14)" stroke-width="2" fill="rgba(255, 255, 255, 0.03)"/>
+                <polygon points="10,125 70,160 70,230 10,265 -50,230 -50,160" stroke="rgba(255, 255, 255, 0.11)" stroke-width="2"/>
+                <polygon points="130,125 190,160 190,230 130,265 70,230 70,160" stroke="rgba(255, 255, 255, 0.2)" stroke-width="2.5" fill="rgba(255, 255, 255, 0.06)"/>
+                <polygon points="250,125 310,160 310,230 250,265 190,230 190,160" stroke="rgba(255, 255, 255, 0.13)" stroke-width="2"/>
+                <polygon points="370,125 430,160 430,230 370,265 310,230 310,160" stroke="rgba(255, 255, 255, 0.15)" stroke-width="2" fill="rgba(255, 255, 255, 0.04)"/>
+                <polygon points="70,230 130,265 130,335 70,370 10,335 10,265" stroke="rgba(255, 255, 255, 0.18)" stroke-width="2" fill="rgba(255, 255, 255, 0.05)"/>
+                <polygon points="190,230 250,265 250,335 190,370 130,335 130,265" stroke="rgba(255, 255, 255, 0.22)" stroke-width="2"/>
+                <polygon points="130,335 190,370 190,440 130,475 70,440 70,370" stroke="rgba(255, 255, 255, 0.1)" stroke-width="2"/>
+                <polygon points="250,335 310,370 310,440 250,475 190,440 190,370" stroke="rgba(255, 255, 255, 0.16)" stroke-width="2" fill="rgba(255, 255, 255, 0.03)"/>
+            </svg>
+        </div>
+
+        <!-- Slide 1: Classroom (pic_3.jpg) -->
+        <div class="hero-slide active-slide">
+            <div class="hero-bg" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.65) 100%), url('pic_3.jpg');"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Self Discipline Promotes Excellence</p>
+                <h1 class="hero-title">A Vibrant Hub Of Learning <span>And Growth</span></h1>
+                <p class="hero-description">
+                    Every day at Muguga Comprehensive School is an opportunity for our students to learn, collaborate, and grow into confident young minds ready to make a meaningful impact in society.
+                </p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn-primary-custom">Learn More &gt;</a>
+                    <a href="academia.html" class="btn-outline-custom">Discover Our School &gt;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Computer Lab (pic_1.jpg) -->
+        <div class="hero-slide">
+            <div class="hero-bg" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.65) 100%), url('pic_1.jpg');"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">State-of-the-Art Facilities</p>
+                <h1 class="hero-title">Empowering Digital Literacy <span>For Tomorrow</span></h1>
+                <p class="hero-description">
+                    Equipping learners with modern computer skills, digital resources, and interactive technology in our fully-equipped ICT lab.
+                </p>
+                <div class="hero-buttons">
+                    <a href="academia.html" class="btn-primary-custom">Explore ICT &gt;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Athletics & Red Kits (pic_2.jpg) -->
+        <div class="hero-slide">
+            <div class="hero-bg" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.65) 100%), url('pic_2.jpg');"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Holistic Development</p>
+                <h1 class="hero-title">Excelling Both In Class <span>And On The Field</span></h1>
+                <p class="hero-description">
+                    From competitive track athletics to team sports, we foster discipline, resilience, and school spirit across every grade.
+                </p>
+                <div class="hero-buttons">
+                    <a href="co-curricular.html" class="btn-primary-custom">View Sports &gt;</a>
+                    <a href="about.html" class="btn-outline-custom">Student Life &gt;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Science Laboratory (pic_4.jpg) -->
+        <div class="hero-slide">
+            <div class="hero-bg" style="background-image: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.65) 100%), url('pic_4.jpg');"></div>
+            <div class="hero-content">
+                <p class="hero-subtitle">Academic Rigor</p>
+                <h1 class="hero-title">Practical Science &amp; <span>Hands-On Discovery</span></h1>
+                <p class="hero-description">
+                    Our dedicated science laboratories encourage curiosity, critical observation, and practical experimentation under expert faculty guidance.
+                </p>
+                <div class="hero-buttons">
+                    <a href="academia.html" class="btn-primary-custom">Our Curriculum &gt;</a>
+                    <a href="contact.html" class="btn-outline-custom">Admissions &gt;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Previous / Next Arrows -->
+        <button class="hero-prev" data-hero-step="-1" aria-label="Previous Slide">&#10094;</button>
+        <button class="hero-next" data-hero-step="1" aria-label="Next Slide">&#10095;</button>
+
+        <!-- Slideshow Navigation Dots -->
+        <div class="hero-dot-container">
+            <span class="hero-dot active" data-hero-slide="1"></span>
+            <span class="hero-dot" data-hero-slide="2"></span>
+            <span class="hero-dot" data-hero-slide="3"></span>
+            <span class="hero-dot" data-hero-slide="4"></span>
+        </div>
+    </section>
+
+    <!-- News & Admissions Section -->
+    <section id="academia" class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Stay Updated</p>
+                <h2 class="section-title">News &amp; Admissions</h2>
+            </div>
+            
+            <div class="news-grid">
+                <!-- Card 1: New Admissions -->
+                <div class="news-card">
+                    <div>
+                        <span class="news-badge">Admissions</span>
+                        <h3>2026 Admissions Now Open</h3>
+                        <p>Applications for incoming students are ongoing. Discover our vibrant learning community, exceptional facilities, and student life at Muguga.</p>
+                    </div>
+                    <a href="fillable-admission-form.html" class="read-more">Apply Today &gt;</a>
+                </div>
+
+                <!-- Card 2: Academic Updates -->
+                <div class="news-card">
+                    <div>
+                        <span class="news-badge">Academics</span>
+                        <h3>Term Schedule &amp; Calendars</h3>
+                        <p>The academic calendar and mid-term evaluation timetables have been updated. Parents can check and download the official Ministry of Education timetables.</p>
+                    </div>
+                    <a href="downloads.html" class="read-more">View Details &gt;</a>
+                </div>
+
+                <!-- Card 3: Co-Curricular / Sports -->
+                <div class="news-card" id="co-curricular">
+                    <div>
+                        <span class="news-badge">Co-Curricular</span>
+                        <h3>Inter-Class Sports Week</h3>
+                        <p>Gear up for an action-packed week of competitive athletics, football matches in our red sports kits, and team camaraderie.</p>
+                    </div>
+                    <a href="co-curricular.html" class="read-more">Learn More &gt;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>MUGUGA GREEN COMPREHENSIVE SCHOOL</h3>
+                <p><small>A vibrant hub of learning, self-discipline, and holistic growth, shaping tomorrow's leaders with academic excellence and core values.</small></p>
+            </div>
+
+            <div class="footer-col">
+                <h3>CONTACT US</h3>
+                <ul>
+                    <li><a  href="contact.html" data-mail="bXVndWdhZ3JlZW5wcmltYXJ5MDFAZ21haWwuY29t" data-text="show">Email us</a></li>
+                    <li><a  href="contact.html" data-tel="KzI1NCA3MjkgNDE3IDY0Nw==" data-text="show">Call us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>COMMUNITY</h3>
+                <ul>
+                    <li><a href="about.html">Alumni</a></li>
+                    <li><a href="forum.html">Forum</a></li>
+                    <li><a href="https://www.facebook.com/100064867535118/mentions/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>ADDRESS</h3>
+                <p>Muguga Green Comprehensive School</p>
+                <p>P.O. Box 42153-00100, Westlands</p>
+                <p>Nairobi County,</p>
+                <p>Kenya</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+            <p>Designed by <a id="me" href="contact.html" data-mail="YXJnb25pbmQwMEBwcm90b24ubWU=">Argon ind</a></p>
+            <p>&copy; 2026 Muguga Green Comprehensive School. All rights reserved. | <span class="footer-motto">"Self Discipline Promotes Excellence"</span></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Link -->
+    <script src="script.js"></script>
+    <script src="contact-protect.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>

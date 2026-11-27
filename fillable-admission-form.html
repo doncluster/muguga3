@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUGUGA COMPREHENSIVE SCHOOL | 2027 Admission Application Form</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f8faf9; color: #222222; padding: 2rem 1rem; line-height: 1.6; }
+        .doc-container { max-width: 800px; margin: 0 auto; background: #ffffff; padding: 3rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); border-top: 6px solid #14532d; }
+        .school-header { text-align: center; margin-bottom: 2rem; border-bottom: 2px solid #e5e7eb; padding-bottom: 1.5rem; }
+        .school-header h1 { color: #14532d; font-size: 1.75rem; margin-bottom: 0.25rem; }
+        .school-header p { color: #475569; font-size: 0.95rem; }
+        .badge { display: inline-block; background-color: rgba(250, 204, 21, 0.2); color: #854d0e; font-size: 0.8rem; font-weight: 600; padding: 0.25rem 0.75rem; border-radius: 20px; margin-top: 0.5rem; }
+        h2 { color: #14532d; font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 1rem; padding-bottom: 0.3rem; border-bottom: 1px solid #e2e8f0; }
+        .form-group { margin-bottom: 1.25rem; }
+        label { display: block; font-weight: 600; color: #334155; margin-bottom: 0.5rem; font-size: 0.95rem; }
+        input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select, textarea { width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; background-color: #f8faf9; color: #1e293b; }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: #14532d; background-color: #ffffff; box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.1); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+        .actions { margin-top: 2.5rem; text-align: center; display: flex; gap: 1rem; justify-content: center; }
+        .btn { background-color: #14532d; color: #ffffff; font-weight: 600; padding: 0.85rem 2rem; border: none; border-radius: 6px; cursor: pointer; font-size: 1rem; transition: background-color 0.2s, transform 0.2s; text-decoration: none; display: inline-block; }
+        .btn:hover { background-color: #166534; transform: translateY(-2px); }
+        .btn-secondary { background-color: #475569; }
+        .btn-secondary:hover { background-color: #334155; }
+        @media (max-width: 600px) { .form-row { grid-template-columns: 1fr; gap: 0; } }
+        @media print { body { background-color: #ffffff; padding: 0; } .doc-container { box-shadow: none; padding: 1rem; } .actions { display: none; } input, select, textarea { border: none; border-bottom: 1px solid #000; background: transparent; border-radius: 0; padding: 0.25rem 0; } }
+    </style>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="doc-container">
+        <div class="school-header">
+            <h1>MUGUGA GREEN COMPREHENSIVE SCHOOL</h1>
+            <p>P.O. Box 42153-00100, Nairobi | Tel: <span data-text-b64="KzI1NCA3MjkgNDE3IDY0Nw==">see contact page</span> | Email: <span data-text-b64="bXVndWdhZ3JlZW5wcmltYXJ5MDFAZ21haWwuY29t">see contact page</span></p>
+            <div class="badge">Self Discipline Promotes Excellence</div>
+        </div>
+
+        <h2 style="text-align: center; border:none; color: #14532d; font-size: 1.4rem; margin-bottom: 1.5rem;">2027 ADMISSION APPLICATION FORM</h2>
+
+        <form data-print-on-submit>
+            <h2>Learner Particulars</h2>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="studentName">Full Name of Learner:</label>
+                    <input type="text" id="studentName" placeholder="Enter student's full name" required maxlength="100">
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="gradeSeeking">Grade Seeking Admission For (2027):</label>
+                    <select id="gradeSeeking" required>
+                        <option value="">Select Grade</option>
+                        <option value="PP1">PP1 (ECDE)</option>
+                        <option value="PP2">PP2 (ECDE)</option>
+                        <option value="Grade 1">Grade 1</option>
+                        <option value="Grade 2">Grade 2</option>
+                        <option value="Grade 3">Grade 3</option>
+                        <option value="Grade 4">Grade 4</option>
+                        <option value="Grade 5">Grade 5</option>
+                        <option value="Grade 6">Grade 6</option>
+                        <option value="Grade 7">Grade 7 (Junior Secondary)</option>
+                        <option value="Grade 8">Grade 8 (Junior Secondary)</option>
+                        <option value="Grade 9">Grade 9 (Junior Secondary)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                    </select>
+                </div>
+            </div>
+
+            <h2>Parent / Guardian Particulars</h2>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="guardianName">Parent / Guardian Full Name:</label>
+                    <input type="text" id="guardianName" placeholder="Enter guardian's name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" placeholder="+254 7XX XXX XXX" required pattern="^\+?[0-9\s\-]{10,15}$" maxlength="20" title="Enter a phone number such as <span data-text-b64="KzI1NCA3MjkgNDE3IDY0Nw==">see contact page</span>">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" placeholder="parent@example.com" required maxlength="254">
+                </div>
+                <div class="form-group">
+                    <label for="address">Residential Address / Estate:</label>
+                    <input type="text" id="address" placeholder="e.g. Westlands, Nairobi" required>
+                </div>
+            </div>
+
+            <h2>Previous School Details (For Transfers)</h2>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="prevSchool">Previous School Name (If applicable):</label>
+                    <input type="text" id="prevSchool" placeholder="Name of previous school">
+                </div>
+                <div class="form-group">
+                    <label for="upiNumber">NEMIS / UPI Number:</label>
+                    <input type="text" id="upiNumber" placeholder="UPI assessment number">
+                </div>
+            </div>
+
+            <div class="actions">
+                <a href="downloads.html" class="btn btn-secondary">&lt; Back to Downloads</a>
+                <button type="submit" class="btn">Print / Save as PDF</button>
+            </div>
+        </form>
+    </div>
+    <script src="print.js"></script>
+    <script src="contact-protect.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
